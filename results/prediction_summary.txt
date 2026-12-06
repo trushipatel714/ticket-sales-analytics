@@ -1,0 +1,8 @@
+Price vs demand (linear regression):
+  tickets_per_booking = 4.215 + (-0.0121 x price)
+  -> every +$10 in price changes tickets per booking by -0.121
+  R^2 = 0.066
+
+Monthly demand forecast (trend + seasonality, last 6 months held out):
+  Model MAPE          : 2.9%
+  Same-month-last-year: 11.3%  (baseline)

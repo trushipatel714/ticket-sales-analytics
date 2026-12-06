@@ -1,0 +1,31 @@
+Bookings analysed: 19,700
+Total revenue: $5,307,325
+
+Revenue by city (USD millions):
+City
+New York         1.58
+Los Angeles      1.27
+Chicago          0.96
+Houston          0.76
+San Francisco    0.73
+
+Tickets by event type:
+Event_Type
+Concert     20740
+Sports      16527
+Festival    13944
+Theatre      9914
+
+Revenue share by event type (%):
+Event_Type
+Concert     35.8
+Sports      34.9
+Festival    15.6
+Theatre     13.8
+
+Busiest month (both years combined): 7  |  quietest: 1
+
+Platform split (%):
+Platform
+Mobile App    62.3
+Web           37.7

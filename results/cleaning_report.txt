@@ -1,0 +1,17 @@
+Raw rows   : 20,700
+Clean rows : 19,700
+
+invalid_rows_removed: 300
+duplicates_removed: 400
+suspected_bot_bookings_removed: 300
+
+Injected problem rows : 1000
+Caught by cleaning    : 1000 (100.0%)
+Missed                : 0
+Good rows removed     : 0 (false positives)
+
+Per issue type (caught / injected):
+  bot_booking        300 / 300  
+  duplicate          400 / 400  
+  payment_failure    200 / 200  
+  corrupted_price    100 / 100  
